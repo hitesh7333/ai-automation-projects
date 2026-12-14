@@ -1,0 +1,20 @@
+[
+  {
+    "tag": "greeting",
+    "exact_matches": ["hi", "hello", "hey"],
+    "patterns": ["hello there", "good morning", "hi bot"],
+    "response": "Hello! How can I help you today?"
+  },
+  {
+    "tag": "support_hours",
+    "exact_matches": [],
+    "patterns": ["support hours", "when are you open", "customer care timing", "working hours"],
+    "response": "Support is available Monday to Saturday, 9:00 AM to 6:00 PM IST."
+  },
+  {
+    "tag": "refund_policy",
+    "exact_matches": [],
+    "patterns": ["refund policy", "get a refund", "cancel subscription", "money back"],
+    "response": "Subscription cancellations take effect at the end of the current billing cycle; eligible refunds are processed within 5-7 business days."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "job-1",
+      "action": "echo",
+      "payload": "Syncing daily report metadata",
+      "max_retries": 2,
+      "status": "pending"
+    },
+    {
+      "id": "job-2",
+      "action": "fail_times",
+      "payload": "Fetching upstream feed",
+      "_failures_left": 1,
+      "max_retries": 3,
+      "status": "pending"
+    }
+  ]
+}

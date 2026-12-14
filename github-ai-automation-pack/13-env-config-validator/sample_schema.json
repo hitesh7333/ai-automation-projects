@@ -1,0 +1,7 @@
+{
+  "required": ["APP_ENV", "PORT", "DEBUG"],
+  "types": {
+    "PORT": "int",
+    "DEBUG": "bool"
+  }
+}

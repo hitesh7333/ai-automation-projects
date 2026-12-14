@@ -1,0 +1,5 @@
+{
+  "event": "payment.succeeded",
+  "order_id": "ORD-1042",
+  "amount": 1499
+}
